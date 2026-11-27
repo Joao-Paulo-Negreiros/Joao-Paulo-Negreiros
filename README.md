@@ -15,4 +15,4 @@ Estação IoT de monitoramento ambiental: ESP32 com 4 sensores, registro local e
 
 📫 Contato
 
-LinkedIn · www.linkedin.com/in/joão-paulo-negreiros-do-monte-borges-leal-401951413
+LinkedIn · www.linkedin.com/in/joao-paulo-negreiros
